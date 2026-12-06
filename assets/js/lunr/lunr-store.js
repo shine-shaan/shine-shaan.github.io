@@ -136,4 +136,10 @@ var store = [{
         "tags": ["nginx","process"],
         "url": "/software/two-way-of-nginx-process-restart/",
         "teaser": null
+      },{
+        "title": "정규직이 기업에 효과적인가?",
+        "excerpt":"정규직과 프리랜서의 차이 한국에서의 정규직과 프리랜서의 차이는 흔히들 “안정적인 직장”, “단기 계약직” 으로 인식한다. 이 인식은 현상적으로 옳아 보일 수 있지만 근본적으로는 틀렸다. 정규직은 “기업의 이익을 위해 기한의 정함 없이 근로를 제공하는 형태”, 프리랜서는 “기업에 특정 가치 제공을 목표로 근로를 제공하는 형태” 이다. 둘의 차이는 기간이나 직위의 고하가 아니다. 계약의...","categories": ["business"],
+        "tags": ["business","lifestyle"],
+        "url": "/business/freelancer-is-better-than-regular-employee/",
+        "teaser": null
       }]

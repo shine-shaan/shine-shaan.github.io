@@ -1,4 +1,78 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://blog.sciencebro.kr/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.sciencebro.kr/" rel="alternate" type="text/html" /><updated>2026-10-19T22:38:00+09:00</updated><id>https://blog.sciencebro.kr/feed.xml</id><title type="html">Shaan Blog</title><subtitle>blog of software develop and business log  문제 해결을 위한 수단을 연구하며 기록합니다</subtitle><author><name>Shaan Lee</name></author><entry><title type="html">nginx 재시작을 위한 두 가지 방법</title><link href="https://blog.sciencebro.kr/software/two-way-of-nginx-process-restart/" rel="alternate" type="text/html" title="nginx 재시작을 위한 두 가지 방법" /><published>2026-10-10T12:00:00+09:00</published><updated>2026-10-10T12:00:00+09:00</updated><id>https://blog.sciencebro.kr/software/two-way-of-nginx-process-restart</id><content type="html" xml:base="https://blog.sciencebro.kr/software/two-way-of-nginx-process-restart/">&lt;h2 id=&quot;nginx-기능&quot;&gt;nginx 기능&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://blog.sciencebro.kr/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.sciencebro.kr/" rel="alternate" type="text/html" /><updated>2026-12-06T16:58:24+09:00</updated><id>https://blog.sciencebro.kr/feed.xml</id><title type="html">Shaan Blog</title><subtitle>blog of software develop and business log  문제 해결을 위한 수단을 연구하며 기록합니다</subtitle><author><name>Shaan Lee</name></author><entry><title type="html">정규직이 기업에 효과적인가?</title><link href="https://blog.sciencebro.kr/business/freelancer-is-better-than-regular-employee/" rel="alternate" type="text/html" title="정규직이 기업에 효과적인가?" /><published>2026-11-23T12:00:00+09:00</published><updated>2026-11-23T12:00:00+09:00</updated><id>https://blog.sciencebro.kr/business/freelancer-is-better-than-regular-employee</id><content type="html" xml:base="https://blog.sciencebro.kr/business/freelancer-is-better-than-regular-employee/">&lt;h2 id=&quot;정규직과-프리랜서의-차이&quot;&gt;정규직과 프리랜서의 차이&lt;/h2&gt;
+
+&lt;p&gt;한국에서의 정규직과 프리랜서의 차이는 흔히들 “안정적인 직장”, “단기 계약직” 으로 인식한다.&lt;/p&gt;
+
+&lt;p&gt;이 인식은 현상적으로 옳아 보일 수 있지만 근본적으로는 틀렸다.&lt;/p&gt;
+
+&lt;p&gt;정규직은 “기업의 이익을 위해 기한의 정함 없이 근로를 제공하는 형태”, 프리랜서는 “기업에 특정 가치 제공을 목표로 근로를 제공하는 형태” 이다.&lt;/p&gt;
+
+&lt;p&gt;둘의 차이는 기간이나 직위의 고하가 아니다. 계약의 대상이 특정 문제를 해결할 수 있는 역량이 존재함을 판단하고, 대상을 장기적으로 고용하며 얻는 이익을 판단한 결과다.&lt;/p&gt;
+
+&lt;p&gt;기업 입장에서 문제를 효과적으로 해결할 수 있는 전문 도구를 상시 고용하기에 비용과 쓰임이 한정적이기 때문에 프리랜서의 형태로 빠르고 확실한 가치 제공을 계약한다.&lt;/p&gt;
+
+&lt;p&gt;반면 다방면으로 쓰이며 상시 고용에 부담 없는 비용으로 정규직 형태로 기간의 구속을 계약한다.&lt;/p&gt;
+
+&lt;h3 id=&quot;정규직이-느린-이유&quot;&gt;정규직이 느린 이유&lt;/h3&gt;
+
+&lt;p&gt;앞서 표현한 듯, 정규직은 “다방면으로 쓰이기에 적합한” 대상이다.&lt;/p&gt;
+
+&lt;p&gt;이 점으로 인해 정규직은 여러 업무를 맡아 수행할 수 있지만 업무의 전문성이 상대적으로 부족하다.&lt;/p&gt;
+
+&lt;p&gt;또한, 정규직이라는 형태로 인한 기업 내부 규칙과 소통 방식을 강하게 적용하기 때문에 판단 과정과 실행에 오랜 시간이 소요된다.&lt;/p&gt;
+
+&lt;h3 id=&quot;프리랜서가-빠른-이유&quot;&gt;프리랜서가 빠른 이유&lt;/h3&gt;
+
+&lt;p&gt;프리랜서는 특정 가치 제공을 위해 계약하는 형태이므로 가치 제공을 위해 필요한 권한을 위임받으며, 해당 업무의 전문성이 있는 대상을 특정한다.&lt;/p&gt;
+
+&lt;p&gt;특정 기간의 구속이 없으므로 프리랜서는 가치 제공을 빠르게 완료하고, 다른 계약을 진행해 수익을 극대화하려는 특성으로 판단 과정과 실행에 최소한의 시간을 소요한다.&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;앞으로-주력이-될-채용-형태&quot;&gt;앞으로 주력이 될 채용 형태&lt;/h2&gt;
+
+&lt;p&gt;최근 인공지능의 발달과 인공지능이 사용할 수 있는 도구 제공으로 단순 업무에 있어서는 저비용, 고속 수행이 가능하다.&lt;/p&gt;
+
+&lt;p&gt;기존 정규직의 정의와 충돌하는 지점으로, 인공지능은 “다방면으로 쓰이기에 적합하며, 상시 계약 비용에 부담이 없는” 형태로 업무 수행이 가능하다.&lt;/p&gt;
+
+&lt;p&gt;그렇다면 앞으로는 정규직이 의미가 있을까?&lt;/p&gt;
+
+&lt;p&gt;다방면에 쓰여야 하는 범용 도구로 인공지능이 존재하므로 기업은 몇 배의 비용을 감수하며 정규직을 유지할 필요가 없다.&lt;/p&gt;
+
+&lt;p&gt;인공지능이 해결하기 어려운 전문분야 업무만 프리랜서 계약으로 빠르고, 확실하게 해결하는 형태가 비용구조에 적합하다.&lt;/p&gt;
+
+&lt;h3 id=&quot;최적의-방식이-아니라면-비용-낭비로-이어진다&quot;&gt;최적의 방식이 아니라면 비용 낭비로 이어진다&lt;/h3&gt;
+
+&lt;p&gt;정규직의 비효율에도 불구하고 계약을 유지한다면, 해당 기업의 자금 구조는 매우 불안해질 수 있다.&lt;/p&gt;
+
+&lt;p&gt;정규직이 무엇을 수행하건 최근 근무 형태는 인공지능을 배제하기 어렵다.&lt;/p&gt;
+
+&lt;p&gt;해당 기업은 정규직 비용에 더불어 인공지능 비용까지 부담해야 하는 구조로 운영하게 되기에 정규직 비율을 축소한 기업에 비해 여유자금 소진 속도가 빨라진다.&lt;/p&gt;
+
+&lt;h3 id=&quot;기업이-선택할-수-있는-최적의-구조&quot;&gt;기업이 선택할 수 있는 최적의 구조&lt;/h3&gt;
+
+&lt;p&gt;기업은 정규직이라는 계약 형태를 재고해 대상의 가치를 재평가해야 한다.&lt;/p&gt;
+
+&lt;p&gt;대상이 수행하는 업무가 인공지능이 수행할 수 없는지, 인공지능으로 수행할 경우의 시간과 비용이 얼마나 개선될 수 있는지 판단해야 한다.&lt;/p&gt;
+
+&lt;p&gt;결론적으로는 기업의 핵심 운영 조직인 C-level(임원)만 정규직으로 남고, 실행 영역은 모두 프리랜서가 수행해야 한다.&lt;/p&gt;
+
+&lt;p&gt;기업의 사업 형태가 변화하고, 시장이 변화함에 있어서 정규직은 전문성이 부족하고 비용이 높게 책정된 비효율적인 방식이기 때문이다.&lt;/p&gt;
+
+&lt;p&gt;기업은 서로 다른 수행 주체가 이전 업무를 이해할 수 있는 기록을 관리하는 방법을 고민해야 한다.&lt;/p&gt;
+
+&lt;p&gt;프리랜서는 기록의 연속성이 우수한 기업에서 더 효율적이고, 명확한 가치를 제공할 수 있다.&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;개인에게-필요한-변화&quot;&gt;개인에게 필요한 변화&lt;/h2&gt;
+
+&lt;p&gt;기업이 아닌 개인의 입장에서는 현재 당신과 계약한 기업의 가치가 아닌 당신의 가치를 평가해야 한다.&lt;/p&gt;
+
+&lt;p&gt;당신의 업무 방식에서 개인의 경험과 고찰, 영감이 얼마나 필요한지 판단하며 다른 개인으로 대체되었을 때의 파급력과 개인이 아닌 인공지능으로 대체되었을 때의 파급력을 평가해야 한다.&lt;/p&gt;
+
+&lt;p&gt;만약 앞선 가치 평가에서 당신의 가치가 다른 선택지보다 우월하지 않다면 당신의 정규직 계약은 매우 불안정하다고 판단하고, 개인의 가치 향상에 집중해야 한다.&lt;/p&gt;
+
+&lt;p&gt;개인의 가치 향상은 관찰, 고찰, 기록에서 파생된다.&lt;/p&gt;</content><author><name>Shaan Lee</name></author><category term="business" /><category term="business" /><category term="lifestyle" /><summary type="html">문제 해결을 위해 최적의 방식으로 개별 프리랜서를 계약하는 게 기업의 비용 관리와 목적 달성에 유리하다</summary></entry><entry><title type="html">nginx 재시작을 위한 두 가지 방법</title><link href="https://blog.sciencebro.kr/software/two-way-of-nginx-process-restart/" rel="alternate" type="text/html" title="nginx 재시작을 위한 두 가지 방법" /><published>2026-10-10T12:00:00+09:00</published><updated>2026-10-10T12:00:00+09:00</updated><id>https://blog.sciencebro.kr/software/two-way-of-nginx-process-restart</id><content type="html" xml:base="https://blog.sciencebro.kr/software/two-way-of-nginx-process-restart/">&lt;h2 id=&quot;nginx-기능&quot;&gt;nginx 기능&lt;/h2&gt;
 
 &lt;p&gt;nginx는 주로 정적 파일을 서버에서 반환하기 위한 용도, 서버의 특정 로컬 경로와 외부 접속 경로를 라우팅하는 용도로 사용한다.&lt;/p&gt;
 
@@ -878,42 +952,4 @@ RPC 노드는 네트워크를 구성하는 각 노드를 의미하며, 사용자
 &lt;/table&gt;
 
 &lt;p&gt;서비스에 사용할 네트워크 선정 시 참고할 수 있는 사이트를 아래에 기재한다. &lt;br /&gt;
-&lt;a href=&quot;https://l2beat.com/scaling/summary&quot;&gt;L2Beat&lt;/a&gt; &lt;br /&gt;&lt;/p&gt;</content><author><name>Shaan Lee</name></author><category term="software" /><category term="software" /><category term="blockchain" /><summary type="html">이더리움 시스템을 복제하여 운영하는 Layer 2 체인의 운영 안정성과 전용 RPC 노드의 필요성</summary></entry><entry><title type="html">이더리움 L2 네트워크와 ZKsync Era 소개</title><link href="https://blog.sciencebro.kr/software/introduce-ethereum-layer2-zksync-era/" rel="alternate" type="text/html" title="이더리움 L2 네트워크와 ZKsync Era 소개" /><published>2026-03-21T12:00:00+09:00</published><updated>2026-03-21T12:00:00+09:00</updated><id>https://blog.sciencebro.kr/software/introduce-ethereum-layer2-zksync-era</id><content type="html" xml:base="https://blog.sciencebro.kr/software/introduce-ethereum-layer2-zksync-era/">&lt;h2 id=&quot;ethereum&quot;&gt;Ethereum&lt;/h2&gt;
-&lt;p&gt;이더리움은 이전 포스트의 내용처럼 &lt;strong&gt;지분 증명&lt;/strong&gt; 방식을 이용한 블록체인 네트워크다. &lt;br /&gt;
-이더리움은 작업 증명 방식의 네트워크에 비교했을 때 빠른 블록 생성 속도를 강점으로 가지지만, 대용량 트래픽 환경에서는 한정적인 자원으로 인해 사용자 체감 속도가 원활하지 않을 수 있다. &lt;br /&gt;
-이더리움 네트워크 안에서 블록을 압축해 기록하는 방식으로 특정 계약의 블록 효율을 높이는 시도가 있지만, &lt;br /&gt;
-이 방식은 네트워크 자체의 속도 향상이 아닌 특정 스마트 컨트랙트 동작을 위한 사전 작업으로 &lt;br /&gt;
-오프체인에서 데이터를 압축하는 과정이 포함되기 때문에 기술적 숙련도를 요구되며, 압축 과정에서의 변조될 위험이 존재한다. &lt;br /&gt;&lt;/p&gt;
-
-&lt;h3 id=&quot;layer-2&quot;&gt;Layer 2&lt;/h3&gt;
-&lt;p&gt;이더리움 네트워크에서 &lt;strong&gt;Layer&lt;/strong&gt; 개념을 이용해 블록 생성 속도 향상, 비용 절감 및 특수 기능을 목적으로 하는 Layer 2 네트워크가 존재한다. &lt;br /&gt;
-Layer 2에 속하는 네트워크는 자체 네트워크(Layer 2)에서 블록을 생성한 뒤 여러 블록을 모아 이더리움 메인 네트워크(Layer 1)에 블록을 생성하는 방식을 이용한다. &lt;br /&gt;
-Layer 2 방식을 이용하면 메인 네트워크의 블록 생성 대기열과 별개로 블록을 생성하여 속도 향상을 누릴 수 있고, &lt;br /&gt;
-Layer 1 의 높은 네트워크 비용을 여러 트랜잭션이 나누어 부담하기에 비용 절감 효과를 누린다. &lt;br /&gt;
-데이터 무결성과 추적에 대해서는 Layer 2의 트랜잭션 추적과 Layer 1에 기록된 블록 정보를 이용할 수 있으므로 결과적인 보안성은 이더리움 메인 네트워크와 같다. &lt;br /&gt;&lt;/p&gt;
-
-&lt;h3 id=&quot;zksync-era&quot;&gt;ZKsync Era&lt;/h3&gt;
-&lt;p&gt;이 포스트에서는 한국 기술 블로그에 잘 소개되지 않은 ZKsync Era 네트워크의 개념을 소개한다. &lt;br /&gt;
-ZKsync Era는 &lt;strong&gt;Zero-Knowledge proof, ZK(영지식 증명)을&lt;/strong&gt; 이용하는 이더리움 Layer 2 네트워크다. &lt;br /&gt;
-영지식 증명은 해시값 비교와 다른 방식으로 데이터를 검증한다. &lt;br /&gt;
-해시값 비교는 검증자가 원본 데이터를 직접 해시로 변환 후 블록체인에 기록된 데이터 해시와 비교하는 방식을 이용해야 해당 데이터의 변조를 확인할 수 있다. &lt;br /&gt;
-데이터 검증 과정에서 검증자가 원본을 확인해 민감정보가 유출되거나, 검증자의 조작에 의한 데이터 변조 가능성 문제가 존재하여 영지식 증명 방식이 보안 측면에서 유리하다. &lt;br /&gt;
-&lt;br /&gt;&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;영지식 증명은 하나의 키 쌍, 데이터 해시를 이용해서 데이터를 기록하고 검증한다. &lt;br /&gt;
-기록과 검증 과정에서 원본 데이터는 데이터 소유자 외에는 노출되지 않는 점이 보안 측면의 이점이다. &lt;br /&gt;
-    &lt;ol&gt;
-      &lt;li&gt;키 쌍 중 &lt;strong&gt;검증 키&lt;/strong&gt;와 &lt;strong&gt;데이터 고유값&lt;/strong&gt;을 블록체인에 기록한다. &lt;br /&gt;&lt;/li&gt;
-      &lt;li&gt;데이터 검증 시점에서 &lt;strong&gt;증명 키&lt;/strong&gt;와 &lt;strong&gt;원본&lt;/strong&gt;을 조합해 &lt;strong&gt;증명&lt;/strong&gt;이라는 수학적 결과물을 생성한다. &lt;br /&gt;&lt;/li&gt;
-      &lt;li&gt;블록체인에 기록된 &lt;strong&gt;검증 키&lt;/strong&gt;를 이용해서 앞서 생성한 &lt;strong&gt;증명&lt;/strong&gt;을 검증한다. &lt;br /&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;strong&gt;검증 키&lt;/strong&gt;의 검증 결과가 “참”이며 데이터 해시와 일치하는 경우 블록체인에 기록된 정보와 소유자의 제출 정보의 무결성을 확인할 수 있다. &lt;br /&gt;
-&lt;br /&gt;&lt;/li&gt;
-    &lt;/ol&gt;
-  &lt;/li&gt;
-  &lt;li&gt;ZKsync Era의 특징은 영지식 증명 외에도 &lt;strong&gt;Abstract Account(AA)&lt;/strong&gt; 개념이 네트워크의 기본 설정인 점이다. &lt;br /&gt;
-AA를 이용하면 트랜잭션 당사자와 수신자 외의 3자가 네트워크 비용을 대납하거나, 트랜잭션의 조건을 설정하는 등의 복잡한 계약 조건을 이용할 수 있다. &lt;br /&gt;
-이 특징을 이용하여 ZKsync Era 내부에서는 가스비 대납자(Paymaster)를 구현하기에 편리하며 WaaS의 프로세스 설계가 편리하다. &lt;br /&gt;
-WaaS의 대표 Paymaster를 사용자 지갑 AA가 사용하도록 설정하고, AA에는 특정 조건을 충족하는 데이터만 트랜잭션에 포함할 수 있는 로직을 이용하면 &lt;br /&gt;
-서비스의 프로세스에서 벗어나는 엣지 케이스를 줄이는 리스크 완화가 가능하다. &lt;br /&gt;&lt;/li&gt;
-&lt;/ul&gt;</content><author><name>Shaan Lee</name></author><category term="software" /><category term="software" /><category term="blockchain" /><summary type="html">이더리움의 검증 능력을 차용하며 비용과 속도 측면의 사용성을 높이는 Layer 2 네트워크, 영지식 검증 방식을 이용해 데이터 검증 능력을 극대화하는 ZKsync Era</summary></entry></feed>
+&lt;a href=&quot;https://l2beat.com/scaling/summary&quot;&gt;L2Beat&lt;/a&gt; &lt;br /&gt;&lt;/p&gt;</content><author><name>Shaan Lee</name></author><category term="software" /><category term="software" /><category term="blockchain" /><summary type="html">이더리움 시스템을 복제하여 운영하는 Layer 2 체인의 운영 안정성과 전용 RPC 노드의 필요성</summary></entry></feed>
