@@ -51,7 +51,7 @@ ESM-2 를 이용한 단백질 임베딩 벡터를 1차 필터로 사용한 이�
 
 ## 연구 결과
 
-학습 후 평가 결과를 보면, unknown 클래스 불균형에도 불구하고 tape_measure, j, portal_protein 등의 서열 변동이 적은 단백질 유추 성능이 기대됩니다.
+학습 후 평가 결과를 보면, unknown 클래스 불균형에도 불구하고 big_protein, plate_anchor_protein, portal_protein 등의 서열 변동이 적은 단백질 유추 성능이 기대됩니다.
 
 Unknown 클래스에서 알려진 기능 단백질을 추가 분류하고, 임베딩 사이즈를 키우는 등의 조정으로 더 나은 성능을 기대할 수 있습니다.
 
@@ -66,7 +66,7 @@ Unknown 클래스에서 알려진 기능 단백질을 추가 분류하고, 임�
 |  big_protein  | 0.59      | 0.82   | 0.68     | 215     |
 |     holin      | 0.59      | 0.52   | 0.55     | 161     |
 |       plate_anchor_protein        | 0.66      | 0.90   | 0.76     | 151     |
-|  tail_protain  | 0.52      | 0.88   | 0.65     | 157     |
+|  tail_protein  | 0.52      | 0.88   | 0.65     | 157     |
 |   integrase    | 0.83      | 0.55   | 0.66     | 137     |
 |   polymerase   | 0.77      | 0.59   | 0.67     | 39      |
 |    helicase    | 0.00      | 0.00   | 0.00     | 51      |
