@@ -5,8 +5,8 @@
     <description>blog of software develop and business log  문제 해결을 위한 수단을 연구하며 기록합니다</description>
     <link>https://blog.sciencebro.kr/</link>
     <atom:link href="https://blog.sciencebro.kr/rss.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Mon, 14 Dec 2026 19:30:34 +0900</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 19:30:34 +0900</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 19:34:23 +0900</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:34:23 +0900</lastBuildDate>
     
     <item>
       <title>정규직이 기업에 효과적인가?</title>
@@ -337,7 +337,7 @@ kill -QUIT &amp;lt;new PID&amp;gt;
 
 &lt;p&gt;임베딩 벡터를 이용한 클러스터 매칭에 사용된 데이터베이스는 UniProt50 전체를 대상으로 합니다.&lt;/p&gt;
 
-&lt;p&gt;주요 타겟 기능은 rbp 이고, rbp 기능은 tail_fiber 하위에 속하는 기능으로 박테리아 표면과 상호작용하는 부위를 의미합니다.&lt;/p&gt;
+&lt;p&gt;주요 타겟 기능은 tail_protein 이고, tail_fiber 하위에 속하는 기능으로 박테리아 표적성을 결정하는 부위입니다.&lt;/p&gt;
 
 &lt;p&gt;커스텀 데이터 단백질은 서로 앞뒤 관계를 가지고 있습니다. (IS_NEXT_TO, IS_PREVIOUS_TO)&lt;/p&gt;
 
